@@ -15,7 +15,7 @@ and an elegant shell-style way to execute processes.}
 
 Name:    python-%project_name
 Version: 0.2.12
-Release: 2.ROCKIT4%{?dist}
+Release: 3.ROCKIT1%{?dist}
 Summary: Process management library
 
 Group:   Development/Languages
@@ -69,6 +69,9 @@ Conflicts: python36-%project_name
 
 
 %changelog
+* Fri Dec 04 2026 Andrey Kulaev <adkulaev@gmail.com> - 0.2.12-3.ROCKIT1
+- Add _on_output option
+
 * Mon May 18 2026 Linar Nasyyrov <lnasyyrov@k2.cloud> - 0.2.12-2.ROCKIT4
 - Add redos 8.0 support
 
